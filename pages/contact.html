@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <title>Hamdi Zayen - Contact</title>
+</head>
+
+<body>
+    <header>
+        <h1>Hamdi Zayen</h1>
+        <p>Étudiant en Génie Informatique - IIT Sfax</p>
+        <nav>
+            <a href="../index.html">Accueil</a>
+            <a href="parcours.html">Parcours</a>
+            <a href="competences.html">Compétences</a>
+            <a href="stages.html">Stages</a>
+            <a href="evenements.html">Événements</a>
+            <a href="matieres.html">Matières</a>
+            <a href="passions.html">Passions</a>
+            <a href="quiz.html">Quiz</a>
+            <a id="menu_actuel" href="contact.html">Contact</a>
+            <a href="temoignage.html">Témoignage IIT</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Me contacter</h2>
+            <p>Remplissez ce formulaire pour m'envoyer un email.</p>
+
+            <form action="mailto:hamdizayen5@gmail.com" method="post" enctype="text/plain">
+                <fieldset>
+                    <legend>Formulaire de contact</legend>
+                    <table>
+                        <tr>
+                            <td><label for="nom">Nom :</label></td>
+                            <td><input type="text" name="nom" id="nom" required></td>
+                        </tr>
+                        <tr>
+                            <td><label for="email">Email :</label></td>
+                            <td><input type="email" name="email" id="email" required></td>
+                        </tr>
+                        <tr>
+                            <td><label for="sujet">Sujet :</label></td>
+                            <td><input type="text" name="sujet" id="sujet"></td>
+                        </tr>
+                        <tr>
+                            <td><label for="message">Message :</label></td>
+                            <td><textarea name="message" id="message" rows="6" required></textarea></td>
+                        </tr>
+                    </table>
+                </fieldset>
+                <input type="submit" value="Envoyer">
+                <input type="reset" value="Effacer">
+            </form>
+        </section>
+
+        <section>
+            <h2>Mes coordonnées</h2>
+            <p>
+                Email : <a href="mailto:hamdizayen5@gmail.com">hamdizayen5@gmail.com</a><br>
+                Adresse : Hazeg Jbenyena, Sfax, Tunisie
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Hamdi Zayen - hamdizayen5@gmail.com</p>
+    </footer>
+</body>
+
+</html>

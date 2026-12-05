@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <title>Hamdi Zayen - Quiz</title>
+</head>
+
+<body>
+    <header>
+        <h1>Hamdi Zayen</h1>
+        <p>Étudiant en Génie Informatique - IIT Sfax</p>
+        <nav>
+            <a href="../index.html">Accueil</a>
+            <a href="parcours.html">Parcours</a>
+            <a href="competences.html">Compétences</a>
+            <a href="stages.html">Stages</a>
+            <a href="evenements.html">Événements</a>
+            <a href="matieres.html">Matières</a>
+            <a href="passions.html">Passions</a>
+            <a id="menu_actuel" href="quiz.html">Quiz</a>
+            <a href="contact.html">Contact</a>
+            <a href="temoignage.html">Témoignage IIT</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Quiz : testez vos connaissances en développement web</h2>
+            <p>Répondez aux 10 questions puis cliquez sur "Valider" pour voir votre note.</p>
+
+            <form id="quiz">
+                <fieldset>
+                    <legend>1. Que signifie HTML ?</legend>
+                    <input type="radio" name="q1" id="q1a" value="a"><label for="q1a">HyperText Markup Language</label><br>
+                    <input type="radio" name="q1" id="q1b" value="b"><label for="q1b">High Text Machine Language</label><br>
+                    <input type="radio" name="q1" id="q1c" value="c"><label for="q1c">Hyper Tool Multi Language</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>2. Quelle balise donne le titre le plus grand ?</legend>
+                    <input type="radio" name="q2" id="q2a" value="a"><label for="q2a">&lt;h6&gt;</label><br>
+                    <input type="radio" name="q2" id="q2b" value="b"><label for="q2b">&lt;h1&gt;</label><br>
+                    <input type="radio" name="q2" id="q2c" value="c"><label for="q2c">&lt;title&gt;</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>3. Quelle balise permet de créer un lien ?</legend>
+                    <input type="radio" name="q3" id="q3a" value="a"><label for="q3a">&lt;link&gt;</label><br>
+                    <input type="radio" name="q3" id="q3b" value="b"><label for="q3b">&lt;href&gt;</label><br>
+                    <input type="radio" name="q3" id="q3c" value="c"><label for="q3c">&lt;a&gt;</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>4. Quelle propriété CSS change la couleur du texte ?</legend>
+                    <input type="radio" name="q4" id="q4a" value="a"><label for="q4a">color</label><br>
+                    <input type="radio" name="q4" id="q4b" value="b"><label for="q4b">background-color</label><br>
+                    <input type="radio" name="q4" id="q4c" value="c"><label for="q4c">font-color</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>5. Comment relier un fichier CSS à une page HTML ?</legend>
+                    <input type="radio" name="q5" id="q5a" value="a"><label for="q5a">&lt;style src="style.css"&gt;</label><br>
+                    <input type="radio" name="q5" id="q5b" value="b"><label for="q5b">&lt;link rel="stylesheet" href="style.css"&gt;</label><br>
+                    <input type="radio" name="q5" id="q5c" value="c"><label for="q5c">&lt;css&gt;style.css&lt;/css&gt;</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>6. Quelle balise sémantique contient le menu de navigation ?</legend>
+                    <input type="radio" name="q6" id="q6a" value="a"><label for="q6a">&lt;menu&gt;</label><br>
+                    <input type="radio" name="q6" id="q6b" value="b"><label for="q6b">&lt;div&gt;</label><br>
+                    <input type="radio" name="q6" id="q6c" value="c"><label for="q6c">&lt;nav&gt;</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>7. Quel attribut de &lt;img&gt; donne un texte de remplacement ?</legend>
+                    <input type="radio" name="q7" id="q7a" value="a"><label for="q7a">src</label><br>
+                    <input type="radio" name="q7" id="q7b" value="b"><label for="q7b">alt</label><br>
+                    <input type="radio" name="q7" id="q7c" value="c"><label for="q7c">title</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>8. Quel langage rend une page web interactive ?</legend>
+                    <input type="radio" name="q8" id="q8a" value="a"><label for="q8a">JavaScript</label><br>
+                    <input type="radio" name="q8" id="q8b" value="b"><label for="q8b">CSS</label><br>
+                    <input type="radio" name="q8" id="q8c" value="c"><label for="q8c">HTML</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>9. Quelle fonction JavaScript récupère un élément par son id ?</legend>
+                    <input type="radio" name="q9" id="q9a" value="a"><label for="q9a">document.getId()</label><br>
+                    <input type="radio" name="q9" id="q9b" value="b"><label for="q9b">document.querySelectorAll()</label><br>
+                    <input type="radio" name="q9" id="q9c" value="c"><label for="q9c">document.getElementById()</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>10. Quel type d'input permet de choisir une seule réponse ?</legend>
+                    <input type="radio" name="q10" id="q10a" value="a"><label for="q10a">checkbox</label><br>
+                    <input type="radio" name="q10" id="q10b" value="b"><label for="q10b">radio</label><br>
+                    <input type="radio" name="q10" id="q10c" value="c"><label for="q10c">text</label>
+                </fieldset>
+
+                <button type="button" onclick="corriger()">Valider</button>
+                <input type="reset" value="Recommencer">
+            </form>
+
+            <!-- ici le JavaScript affiche la note et les bonnes reponses -->
+            <div id="resultat"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Hamdi Zayen - hamdizayen5@gmail.com</p>
+    </footer>
+    <script src="../js/quiz.js"></script>
+</body>
+
+</html>
