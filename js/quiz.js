@@ -1,20 +1,6 @@
 // Les bonnes reponses du quiz (question 1 -> "a", question 2 -> "b", ...)
 let bonnesReponses = ["a", "b", "c", "a", "b", "c", "b", "a", "c", "b"];
 
-// Le texte de chaque bonne reponse, pour l'afficher a la fin
-let textesReponses = [
-    "HyperText Markup Language",
-    "<h1>",
-    "<a>",
-    "color",
-    "<link rel=\"stylesheet\" href=\"style.css\">",
-    "<nav>",
-    "alt",
-    "JavaScript",
-    "document.getElementById()",
-    "radio"
-];
-
 // Cette fonction est appelee quand on clique sur le bouton "Valider"
 function corriger() {
     let note = 0;
@@ -27,14 +13,11 @@ function corriger() {
         // on recupere le bouton radio coche pour cette question (null si aucun)
         let choix = document.querySelector("input[name='" + nom + "']:checked");
 
-        // on transforme < et > pour qu'ils s'affichent comme du texte
-        let reponse = textesReponses[i].replace(/</g, "&lt;").replace(/>/g, "&gt;");
-
         if (choix != null && choix.value == bonnesReponses[i]) {
             note = note + 1;
-            liste = liste + "<li class='juste'>Question " + (i + 1) + " : " + reponse + " (juste)</li>";
+            liste = liste + "<li class='juste'>Question " + (i + 1) + " : bonne réponse " + bonnesReponses[i] + " (juste)</li>";
         } else {
-            liste = liste + "<li class='faux'>Question " + (i + 1) + " : " + reponse + " (faux)</li>";
+            liste = liste + "<li class='faux'>Question " + (i + 1) + " : bonne réponse " + bonnesReponses[i] + " (faux)</li>";
         }
     }
 
@@ -43,4 +26,7 @@ function corriger() {
         "<h3>Votre note : " + note + " / " + bonnesReponses.length + "</h3>" +
         "<p>Les bonnes réponses :</p>" +
         "<ol>" + liste + "</ol>";
+}
+function effacer() {
+    document.getElementById("resultat").innerHTML = "";
 }
