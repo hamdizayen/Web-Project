@@ -27,6 +27,7 @@ function corriger() {
         "<p>Les bonnes réponses :</p>" +
         "<ol>" + liste + "</ol>";
 }
+// Cette fonction est appelee quand on clique sur le bouton "Recommencer"
 function effacer() {
     document.getElementById("resultat").innerHTML = "";
 }
